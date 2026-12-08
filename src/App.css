@@ -1,0 +1,148 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e8eef7 !important;
+  color: #172b4d !important;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+  background: #e8eef7;
+  min-height: 100vh;
+}
+
+header {
+  background: #123b75 !important;
+  color: white !important;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: white !important;
+}
+
+header p {
+  color: #ffffff !important;
+}
+
+.container h2 {
+  color: #123b75 !important;
+}
+
+.flight-card {
+  background: #ffffff !important;
+  color: #172b4d !important;
+  border: 1px solid #d5deeb;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 4px 12px #00000015;
+}
+
+.airline h3 {
+  color: #123b75 !important;
+}
+
+.airline small,
+.price small,
+.journey p {
+  color: #555555 !important;
+}
+
+.journey {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  text-align: center;
+}
+
+.journey h2,
+.journey strong {
+  color: #123b75 !important;
+}
+
+.line {
+  width: 100px;
+  color: #174ea6;
+}
+
+.line hr {
+  border: 1px solid #174ea6;
+}
+
+.price h2 {
+  color: #174ea6 !important;
+}
+
+form {
+  background: white !important;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #00000015;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  color: #172b4d !important;
+  background: white !important;
+  border: 1px solid #aab8ca;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #666666 !important;
+}
+
+button {
+  background: #174ea6 !important;
+  color: white !important;
+  padding: 10px 17px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.delete {
+  background: #dc3545 !important;
+}
+
+.cancel {
+  background: #777 !important;
+}
+
+@media (max-width: 750px) {
+  .flight-card {
+    flex-direction: column;
+  }
+
+  .journey {
+    gap: 12px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
